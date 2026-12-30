@@ -1,0 +1,22 @@
+name: "This Is my First Pipeline"
+
+on:
+  push:
+
+
+jobs:
+
+  Job1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: We Need to Make Git Clone
+        uses: actions/checkout@v7
+
+      - name: i need to know present working directory
+        run: pwd
+
+
+
+
+
+
