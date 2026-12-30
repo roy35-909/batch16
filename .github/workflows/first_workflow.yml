@@ -2,6 +2,15 @@ name: "This Is my First Pipeline"
 
 on:
   push:
+   branches:
+    - main
+    - dev
+
+  pull_request:
+    branches:
+      - main
+
+
 
 
 jobs:
